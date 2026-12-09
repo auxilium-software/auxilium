@@ -24,7 +24,7 @@ dotnet build
 dotnet publish -c Release -o ./bin/publish
 cd ../../
 
-cd auxilium-services--task-runner/AuxiliumSoftware.AuxiliumServices.BackgroundTaskRunner
+cd auxilium-services--task-runner/AuxiliumSoftware.AuxiliumServices.TaskRunner
 dotnet clean
 dotnet build
 dotnet publish -c Release -o ./bin/publish
